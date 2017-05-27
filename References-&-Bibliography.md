@@ -1,9 +1,8 @@
 <html>
 <head>
-<title>Title</title>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 </head>
-<body>
+<body><p>
 Braberg, H.<i>, et al.</i> SALIGN: a web server for alignment of multiple protein sequences and structures. <i>Structural Bioinformatics</i> 2012;28(15):2072-2073.<p>
 Carugo, O. and Pongor, S. Protein Fold Similarity Estimated by a Probabilistic Approach Based on C-alpha-C-alpha Distance Comparison. <i>J. Mol. Biol.</i> 2002;315:887-898.<p>
 Cliff, M.J.<i>, et al.</i> Conformational Diversity in the TPR Domain-Mediated Interaction of Protein Phosphatase 5 with Hsp90. <i>Structure</i> 2006;14:415-426.<p>
