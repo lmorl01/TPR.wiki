@@ -8,6 +8,8 @@ Carugo, O. and Pongor, S. Protein Fold Similarity Estimated by a Probabilistic A
 Cliff, M.J.<i>, et al.</i> Conformational Diversity in the TPR Domain-Mediated Interaction of Protein Phosphatase 5 with Hsp90. <i>Structure</i> 2006;14:415-426.<p>
 Das, A.K., Cohen, P.T.W. and Barford, D. The structure of the tetratricopeptide repeats of protein phosphatase 5: implications for TPR-mediated protein-protein interactions. <i>The EMBO Journal</i> 1998;17(5):1192-1199.<p>
 Everitt, B.S., Landau, S. and Leese, M. Cluster Analysis. Great Britain: Arnold; 2001.<p>
+Gatto Jr., G.J.<i>, et al.</i> Peroxisomal targeting signal-1 recognition by the TPR domains of human PEX5. <i>Nature Structural Biology</i> 2000;7(12):1091-1095.<p>
+Grizot, S.<i>, et al.</i> The Active N-terminal Region of p67phox. <i>The Journal of Biological Chemistry</i> 2001;276(24):21627-21631.<p>
 Groves, M.R. and Barford, D. Topological Characteristics of Helical Repeat Proteins. <i>Current Opinion in Structural Biology</i> 1999;9:383-389.<p>
 Hammani, K.<i>, et al.</i> Helical repeats modular proteins are major players for organelle gene expression. <i>Biochimie</i> 2014;100:141-150.<p>
 Hinds Jr, T.D. and Sanchez, E.R. Protein Phosphatase 5. <i>Int J Biochem Cell Biol.</i> 2008;40(11):2358-2362.<p>
@@ -22,8 +24,10 @@ McMahon, E. Identification and analysis of TPR domains through structure and seq
 Perry, A.J.<i>, et al.</i> Convergent Evolution of Receptors for Protein Import into Mitochondria. <i>Current Biology</i> 2006;16:221-229.<p>
 Petsko, G.A. and Ringe, D. Protein Structure and Function. London, UK: New Science Press Ltd; 2004.<p>
 Prasad, B.D., Goel, S. and Krishna, P. <i>In Silico</i>Identification of the Carboxylate Clamp Type Tetratricopeptide Repeat Proteins in <i>Arabidopsis</i>and Rice as Putative Co-Chaperones of Hsp90/Hsp70. <i>PLoS ONE</i> 2010;5(9):e12761.<p>
+Scheufler, C.<i>, et al.</i> Structure of TPR Domain-Peptide Complexes: Critical Elements in the Assembly of the Hsp70-Hsp90 Multichaperone Machine. <i>Cell</i> 2000;101:199-210.<p>
 Sikorski, R.S.<i>, et al.</i> A Repeating Amino Acid Motif in CDC23 Defines a Family of Proteins and a New Relationship among Genes Required for Mitosis and RNA Synthesis. <i>Cell</i> 1990;60:307-317.<p>
 Taylor, D. Sams Teach Yourself Unix in 24 Hours. USA: Sams Publishing; 2001.<p>
+Taylor, P.<i>, et al.</i> Two Structures of Cyclophilin 40: Folding and Fidelity in the TPR Domains. <i>Structure</i> 2001;9:431-438.<p>
 Teetor, P. R Cookbook. Sebastopol, CA, USA: O'Reilly; 2011.<p>
 Ye, Y. and Godzik, A. Flexible structure alignment by chaining aligned fragment pairs allowing twists. <i>Bioinformatics</i> 2003;19(Suppl. 2):ii246-ii255.<p>
 Ye, Y. and Godzik, A. Database searching by flexible protein structure alignment. <i>Protein Science</i> 2004;13:1841-1850.<p>
