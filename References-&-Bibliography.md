@@ -22,10 +22,12 @@ Madhusudhan, M.S.<i>, et al.</i> Variable gap penalty for protein sequence-struc
 Madhusudhan, M.S.<i>, et al.</i> Alignment of multiple protein structures based on sequence and structure features. <i>Protein Engineering, Design & Selection</i> 2009;22(9):569-574.<p>
 Main, E.R.G.<i>, et al.</i> Design of Stable Alpha-Helical Arrays from an Idealized TPR Motif. <i>Structure</i> 2003;11:497-508.<p>
 McMahon, E. Identification and analysis of TPR domains through structure and sequence relationships (Unpublished Report). In.: Institute of Structural and Molecular Biology, Dept. of Biological Sciences, Birkbeck, University of London.<p>
+Mirkin, B. Clustering: A Data Recovery Approach. Boca Raton, FL, USA: Chapman & Hall/CRC; 2013.<p>
 Perry, A.J.<i>, et al.</i> Convergent Evolution of Receptors for Protein Import into Mitochondria. <i>Current Biology</i> 2006;16:221-229.<p>
 Petsko, G.A. and Ringe, D. Protein Structure and Function. London, UK: New Science Press Ltd; 2004.<p>
-Prasad, B.D., Goel, S. and Krishna, P. <i>In Silico</i>Identification of the Carboxylate Clamp Type Tetratricopeptide Repeat Proteins in <i>Arabidopsis</i>and Rice as Putative Co-Chaperones of Hsp90/Hsp70. <i>PLoS ONE</i> 2010;5(9):e12761.<p>
+Prasad, B.D., Goel, S. and Krishna, P. <i>In Silico</i> Identification of the Carboxylate Clamp Type Tetratricopeptide Repeat Proteins in <i>Arabidopsis</i>and Rice as Putative Co-Chaperones of Hsp90/Hsp70. <i>PLoS ONE</i> 2010;5(9):e12761.<p>
 Scheufler, C.<i>, et al.</i> Structure of TPR Domain-Peptide Complexes: Critical Elements in the Assembly of the Hsp70-Hsp90 Multichaperone Machine. <i>Cell</i> 2000;101:199-210.<p>
+Schwartz, R.L. and Phoenix, T. Learning Perl. Sebastopol, CA, USA: O'Reilly; 2001.<p>
 Sikorski, R.S.<i>, et al.</i> A Repeating Amino Acid Motif in CDC23 Defines a Family of Proteins and a New Relationship among Genes Required for Mitosis and RNA Synthesis. <i>Cell</i> 1990;60:307-317.<p>
 Sinars, C.R.<i>, et al.</i> Structure of the large FK506-binding protein FKBP51, an Hsp90-binding protein and a component of steroid receptor complexes. <i>PNAS</i> 2003;100(3):868-873.<p>
 Taylor, D. Sams Teach Yourself Unix in 24 Hours. USA: Sams Publishing; 2001.<p>
