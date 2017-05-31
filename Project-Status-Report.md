@@ -7,7 +7,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 12">
 <link rel=File-List href="ProgressReport_files/filelist.xml">
-
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -29,7 +28,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	mso-background-source:auto;
 	mso-pattern:auto;
 	white-space:nowrap;}
-.xl639159
+.xl659159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -48,7 +47,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	mso-background-source:auto;
 	mso-pattern:auto;
 	white-space:nowrap;}
-.xl649159
+.xl669159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -67,7 +66,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	mso-background-source:auto;
 	mso-pattern:auto;
 	white-space:nowrap;}
-.xl659159
+.xl679159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -86,7 +85,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	mso-background-source:auto;
 	mso-pattern:auto;
 	white-space:nowrap;}
-.xl669159
+.xl689159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -105,7 +104,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	mso-background-source:auto;
 	mso-pattern:auto;
 	white-space:normal;}
-.xl679159
+.xl699159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -124,7 +123,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	mso-background-source:auto;
 	mso-pattern:auto;
 	white-space:nowrap;}
-.xl689159
+.xl709159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -143,7 +142,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	mso-background-source:auto;
 	mso-pattern:auto;
 	white-space:nowrap;}
-.xl699159
+.xl719159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -162,7 +161,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	background:#FFC000;
 	mso-pattern:black none;
 	white-space:nowrap;}
-.xl709159
+.xl729159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -181,7 +180,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	background:#FFC000;
 	mso-pattern:black none;
 	white-space:nowrap;}
-.xl719159
+.xl739159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -200,7 +199,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	background:#FFC000;
 	mso-pattern:black none;
 	white-space:nowrap;}
-.xl729159
+.xl749159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -219,7 +218,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	mso-background-source:auto;
 	mso-pattern:auto;
 	white-space:nowrap;}
-.xl739159
+.xl759159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -238,7 +237,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	mso-background-source:auto;
 	mso-pattern:auto;
 	white-space:nowrap;}
-.xl749159
+.xl769159
 	{padding-top:1px;
 	padding-right:1px;
 	padding-left:1px;
@@ -258,8 +257,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 	mso-pattern:auto;
 	white-space:normal;}
 -->
-
-**</head>**
+</head>
 
 <body>
 <!--[if !excel]>&nbsp;&nbsp;<![endif]-->
@@ -287,11 +285,11 @@ tags will be replaced.-->
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td colspan=3 class=xl639159>Project Status Report: TPR</td>
+  <td colspan=3 class=xl659159>Project Status Report: TPR</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td colspan=3 class=xl749159 width=454 style='width:341pt'>31/05/2017</td>
+  <td colspan=3 class=xl769159 width=454 style='width:341pt'>31/05/2017</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
@@ -301,175 +299,175 @@ tags will be replaced.-->
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl649159>Item</td>
-  <td class=xl639159 style='border-left:none'>Count</td>
-  <td class=xl639159 style='border-left:none'>Percent</td>
+  <td class=xl669159>Item</td>
+  <td class=xl659159 style='border-left:none'>Count</td>
+  <td class=xl659159 style='border-left:none'>Percent</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl699159 style='border-top:none'>Identification of the Core
+  <td class=xl719159 style='border-top:none'>Identification of the Core
   Analysis Set</td>
-  <td class=xl709159 style='border-top:none;border-left:none'>&nbsp;</td>
-  <td class=xl709159 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td class=xl729159 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td class=xl729159 style='border-top:none;border-left:none'>&nbsp;</td>
  </tr>
  <tr height=40 style='height:30.0pt'>
   <td height=40 class=xl159159 style='height:30.0pt'></td>
-  <td class=xl669159 width=326 style='border-top:none;width:245pt'>Candidate
+  <td class=xl689159 width=326 style='border-top:none;width:245pt'>Candidate
   PDB Files that may contain TPRs identified for consideration</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>327</td>
-  <td class=xl659159 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>327</td>
+  <td class=xl679159 style='border-top:none;border-left:none'>&nbsp;</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Candidate PDB Files reviewed</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>161</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>49%</td>
+  <td class=xl679159 style='border-top:none'>Candidate PDB Files reviewed</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>218</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>67%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Candidate PDB Files remaining for
+  <td class=xl679159 style='border-top:none'>Candidate PDB Files remaining for
   review</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>166</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>51%</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>109</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>33%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Candidate PDB Files included in
+  <td class=xl679159 style='border-top:none'>Candidate PDB Files included in
   Core Set</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>34</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>21%</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>34</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>16%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Candidate PDB Files excluded from
+  <td class=xl679159 style='border-top:none'>Candidate PDB Files excluded from
   Core Set</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>118</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>73%</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>175</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>80%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Candidate PDB Files marked for
+  <td class=xl679159 style='border-top:none'>Candidate PDB Files marked for
   further review</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>9</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>6%</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>9</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>4%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl699159 style='border-top:none'>FATCAT DB Search TPR 1-3</td>
+  <td class=xl719159 style='border-top:none'>FATCAT DB Search TPR 1-3</td>
+  <td class=xl739159 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl719159 style='border-top:none;border-left:none'>&nbsp;</td>
-  <td class=xl699159 style='border-top:none;border-left:none'>&nbsp;</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>FATCAT DB Search run for TPR 1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>7</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>21%</td>
+  <td class=xl679159 style='border-top:none'>FATCAT DB Search run for TPR 1-3</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>7</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>21%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>FATCAT DB Search in progess for
+  <td class=xl679159 style='border-top:none'>FATCAT DB Search in progess for
   TPR 1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>1</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>3%</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>1</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>3%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Excluded from TPR 1-3 (fewer than
+  <td class=xl679159 style='border-top:none'>Excluded from TPR 1-3 (fewer than
+  3 TPRs)</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>4</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>12%</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl159159 style='height:15.0pt'></td>
+  <td class=xl679159 style='border-top:none'>Prepared for FATCAT DB Search TPR
+  1-3</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>2</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>6%</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl159159 style='height:15.0pt'></td>
+  <td class=xl679159 style='border-top:none'>Not yet prepared for DB Search TPR
+  1-3</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>20</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>59%</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl159159 style='height:15.0pt'></td>
+  <td class=xl719159 style='border-top:none'>FATCAT Pairwise Search TPR 1-3</td>
+  <td class=xl739159 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td class=xl719159 style='border-top:none;border-left:none'>&nbsp;</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl159159 style='height:15.0pt'></td>
+  <td class=xl679159 style='border-top:none'>FATCAT PW Comparisons run for TPR
+  1-3</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>2</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>6%</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl159159 style='height:15.0pt'></td>
+  <td class=xl679159 style='border-top:none'>FATCAT PW Comparisons in progess
+  for TPR 1-3</td>
+  <td class=xl699159 align=right style='border-top:none;border-left:none'>0</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>0%</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl159159 style='height:15.0pt'></td>
+  <td class=xl679159 style='border-top:none'>Excluded from TPR 1-3 (fewer than
   3 TPRs)</td>
   <td class=xl679159 align=right style='border-top:none;border-left:none'>4</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>12%</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>12%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Prepared for FATCAT DB Search TPR
-  1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>2</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>6%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Not yet prepared for DB Search TPR
-  1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>20</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>59%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl699159 style='border-top:none'>FATCAT Pairwise Search TPR 1-3</td>
-  <td class=xl719159 style='border-top:none;border-left:none'>&nbsp;</td>
-  <td class=xl699159 style='border-top:none;border-left:none'>&nbsp;</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>FATCAT PW Comparisons run for TPR
-  1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>2</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>6%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>FATCAT PW Comparisons in progess
-  for TPR 1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>0</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>0%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Excluded from TPR 1-3 (fewer than
-  3 TPRs)</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>4</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>12%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Prepared for FATCAT PW Comparisons
+  <td class=xl679159 style='border-top:none'>Prepared for FATCAT PW Comparisons
   TPR 1-3</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>5</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>15%</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>5</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>15%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Not yet prepared for FATCAT PW TPR
+  <td class=xl679159 style='border-top:none'>Not yet prepared for FATCAT PW TPR
   1-3</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>0</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>0%</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>0</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>0%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Waiting on FATCAT DB Seach TPR 1-3</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>23</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>68%</td>
+  <td class=xl679159 style='border-top:none'>Waiting on FATCAT DB Seach TPR 1-3</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>23</td>
+  <td class=xl709159 align=right style='border-top:none;border-left:none'>68%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl699159 style='border-top:none'>Miscellaneous</td>
+  <td class=xl719159 style='border-top:none'>Miscellaneous</td>
+  <td class=xl739159 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl719159 style='border-top:none;border-left:none'>&nbsp;</td>
-  <td class=xl699159 style='border-top:none;border-left:none'>&nbsp;</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl659159 style='border-top:none'>Storage consumed on blackbird</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>65</td>
-  <td class=xl739159 style='border-top:none;border-left:none'>GB</td>
+  <td class=xl679159 style='border-top:none'>Storage consumed on blackbird</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>65</td>
+  <td class=xl759159 style='border-top:none;border-left:none'>GB</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl729159 style='border-top:none'>Scripts uploaded to GitHub</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>16</td>
-  <td class=xl659159 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td class=xl749159 style='border-top:none'>Scripts uploaded to GitHub</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>16</td>
+  <td class=xl679159 style='border-top:none;border-left:none'>&nbsp;</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl729159 style='border-top:none'>References &amp; Bibliography
+  <td class=xl749159 style='border-top:none'>References &amp; Bibliography
   Items</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>41</td>
-  <td class=xl659159 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>41</td>
+  <td class=xl679159 style='border-top:none;border-left:none'>&nbsp;</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl699159 style='border-top:none'>&nbsp;</td>
+  <td class=xl719159 style='border-top:none'>&nbsp;</td>
+  <td class=xl739159 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl719159 style='border-top:none;border-left:none'>&nbsp;</td>
-  <td class=xl699159 style='border-top:none;border-left:none'>&nbsp;</td>
  </tr>
  <![if supportMisalignedColumns]>
  <tr height=0 style='display:none'>
@@ -490,3 +488,4 @@ tags will be replaced.-->
 </body>
 
 </html>
+
