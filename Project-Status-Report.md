@@ -297,12 +297,7 @@ tags will be replaced.-->
   <td class=xl159159></td>
   <td class=xl159159></td>
  </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl159159 style='height:15.0pt'></td>
-  <td class=xl669159>Topics to discuss</td>
-  <td class=xl659159 style='border-left:none'>Count</td>
-  <td class=xl659159 style='border-left:none'>Percent</td>
- </tr>
+
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
   <td class=xl669159>Item</td>
