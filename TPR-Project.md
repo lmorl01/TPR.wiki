@@ -1,4 +1,3 @@
-**TPR Project**
 
 [Project Status Report](https://github.com/lmorl01/TPR/wiki/Project-Status-Report)
 
