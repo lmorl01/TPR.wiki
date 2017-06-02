@@ -6,6 +6,7 @@
 Braberg, H.<i>, et al.</i> SALIGN: a web server for alignment of multiple protein sequences and structures. <i>Structural Bioinformatics</i> 2012;28(15):2072-2073.<p>
 Carugo, O. and Pongor, S. Protein Fold Similarity Estimated by a Probabilistic Approach Based on C-alpha-C-alpha Distance Comparison. <i>J. Mol. Biol.</i> 2002;315:887-898.<p>
 Cliff, M.J.<i>, et al.</i> Conformational Diversity in the TPR Domain-Mediated Interaction of Protein Phosphatase 5 with Hsp90. <i>Structure</i> 2006;14:415-426.<p>
+D'Andrea, L.D. and Regan, L. TPR proteins: the versatile helix. <i>Trends in Biochemical Sciences</i> 2003;28(12):655-662.<p>
 Das, A.K., Cohen, P.T.W. and Barford, D. The structure of the tetratricopeptide repeats of protein phosphatase 5: implications for TPR-mediated protein-protein interactions. <i>The EMBO Journal</i> 1998;17(5):1192-1199.<p>
 Dohm, J.A.<i>, et al.</i> Cytosolic Domain of the Human Mitochondrial Fission Protein Fis1 Adopts a TPR Fold. <i>Proteins</i> 2004;54(1):153-156.<p>
 Everitt, B.S., Landau, S. and Leese, M. Cluster Analysis. Great Britain: Arnold; 2001.<p>
@@ -16,6 +17,7 @@ Groves, M.R. and Barford, D. Topological Characteristics of Helical Repeat Prote
 Hammani, K.<i>, et al.</i> Helical repeats modular proteins are major players for organelle gene expression. <i>Biochimie</i> 2014;100:141-150.<p>
 Hinds Jr, T.D. and Sanchez, E.R. Protein Phosphatase 5. <i>Int J Biochem Cell Biol.</i> 2008;40(11):2358-2362.<p>
 Holm, L. and Sander, C. Protein Structure Comparison by Alignment of Distance Matrices. <i>Journal of Molecular Biology</i> 1993;233:123-138.<p>
+Jinek, M.<i>, et al.</i> The superhelical TPR-repeat domain of O-linked GlcNAc transferase exhibits structural similarities to importin alpha. <i>Nature Structural & Molecular Biology</i> 2004;11(10):1001-1007.<p>
 Kurochkina, N. Specific sequence combinations at parallel and antiparallel helix-helix interfaces. <i>Journal of Theoretical Biology</i> 2008;225:188-198.<p>
 Kurochkina, N.A. and Iadarola, M.J. Helical assemblies: Structure determinants. <i>Journal of Theoretical Biology</i> 2015;369:80-84.<p>
 Lamb, J.R., Tugendreich, S. and Hieter, P. Tetratrico peptide repeat interactions: to TPR or not to TPR? <i>Trends Biochem Sci</i> 1995;20:257-259.<p>
@@ -28,7 +30,7 @@ Mirkin, B. Clustering: A Data Recovery Approach. Boca Raton, FL, USA: Chapman & 
 Pekkala, M.<i>, et al.</i> The Peptide-Substrate-binding Domain of Collagen Prolyl 4-Hydroxylases is a Tetratricopeptide Repeat Domain with Functional Aromatic Residues. <i>The Journal of Biological Chemistry</i> 2004;279(50):52255-52261.<p>
 Perry, A.J.<i>, et al.</i> Convergent Evolution of Receptors for Protein Import into Mitochondria. <i>Current Biology</i> 2006;16:221-229.<p>
 Petsko, G.A. and Ringe, D. Protein Structure and Function. London, UK: New Science Press Ltd; 2004.<p>
-Prasad, B.D., Goel, S. and Krishna, P. <i>In Silico</i> Identification of the Carboxylate Clamp Type Tetratricopeptide Repeat Proteins in <i>Arabidopsis</i>and Rice as Putative Co-Chaperones of Hsp90/Hsp70. <i>PLoS ONE</i> 2010;5(9):e12761.<p>
+Prasad, B.D., Goel, S. and Krishna, P. <i>In Silico</i>Identification of the Carboxylate Clamp Type Tetratricopeptide Repeat Proteins in <i>Arabidopsis</i>and Rice as Putative Co-Chaperones of Hsp90/Hsp70. <i>PLoS ONE</i> 2010;5(9):e12761.<p>
 Rice, L.M. and Brunger, A.T. Crystal Structure of the Vesicular Transport Protein Sec17: Implications for SNAP Function in SNARE Complex Disassembly. <i>Molecular Cell</i> 1999;4:85-95.<p>
 Scheufler, C.<i>, et al.</i> Structure of TPR Domain-Peptide Complexes: Critical Elements in the Assembly of the Hsp70-Hsp90 Multichaperone Machine. <i>Cell</i> 2000;101:199-210.<p>
 Schwartz, R.L. and Phoenix, T. Learning Perl. Sebastopol, CA, USA: O'Reilly; 2001.<p>
