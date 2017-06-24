@@ -1,6 +1,8 @@
 
 [Project Status Report](https://github.com/lmorl01/TPR/wiki/Project-Status-Report)
 
+[To-Do List](https://github.com/lmorl01/TPR/wiki/To-Do-List)
+
 [Physical Database Schema](http://student.cryst.bbk.ac.uk/~md003/pdbs.pdf)
 
 [TPR Alignments](http://student.cryst.bbk.ac.uk/~md003/alignment.pdf)
