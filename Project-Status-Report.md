@@ -18,7 +18,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td colspan=3 height=20 class=xl769159 width=575 style='height:15.0pt;
-  width:431pt'>20/06/2017</td>
+  width:431pt'>04/07/2017</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
@@ -82,8 +82,8 @@ xmlns="http://www.w3.org/TR/REC-html40">
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>FATCAT DB
   Search run for TPR 1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>13</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>59%</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>14</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'>64%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>FATCAT DB
@@ -106,8 +106,8 @@ xmlns="http://www.w3.org/TR/REC-html40">
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>TPR 1-3
   FATCAT DB Search Failures to be Investigated</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>1</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>5%</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>0</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'>0%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Not yet
@@ -130,8 +130,8 @@ xmlns="http://www.w3.org/TR/REC-html40">
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>FATCAT DB
   Search run for non-3 TPRs</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>6</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>27%</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>7</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'>32%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>FATCAT DB
@@ -154,8 +154,8 @@ xmlns="http://www.w3.org/TR/REC-html40">
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>non-3 TPR
   FATCAT DB Search Failures to be Investigated</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>1</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>5%</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>0</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'>0%</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Not yet
@@ -166,7 +166,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Average
   run time for a non-3 TPR FATCAT DB Search</td>
-  <td class=xl749159 align=right style='border-top:none;border-left:none'>4.3</td>
+  <td class=xl749159 align=right style='border-top:none;border-left:none'>5.3</td>
   <td class=xl759159 style='border-top:none;border-left:none'>Hours</td>
  </tr>
 
@@ -177,13 +177,13 @@ xmlns="http://www.w3.org/TR/REC-html40">
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Storage
   consumed on blackbird</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>71</td>
+  <td class=xl659159 align=right style='border-top:none;border-left:none'>72</td>
   <td class=xl739159 style='border-top:none;border-left:none'>GB</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl729159 style='height:15.0pt;border-top:none'>Scripts
   uploaded to GitHub</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>25</td>
+  <td class=xl659159 align=right style='border-top:none;border-left:none'>26</td>
   <td class=xl659159 style='border-top:none;border-left:none'>&nbsp;</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
