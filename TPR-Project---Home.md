@@ -8,8 +8,8 @@
 [Scripts](https://github.com/lmorl01/TPR)
 <br />Database scripts in SQL, processing and analysis scripts in Perl, statistical analysis and presentation scripts in R
 
-[TPR 1-3 Gallery](http://student.cryst.bbk.ac.uk/~md003/TPR_1-3_Gallery.pdf)
-<br />A (partial) gallery of TPRs from the Core Set
+[Tripartite TPR Gallery](http://student.cryst.bbk.ac.uk/~md003/TPR_1-3_Gallery.pdf)
+<br />A (partial) gallery of tripartite TPRs from the Core Set
 
 [TPR Alignments](http://student.cryst.bbk.ac.uk/~md003/2017-08-10-msa.pdf)
 <br />Sequence alignment of the Core Set to the TPR motif
