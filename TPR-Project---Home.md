@@ -18,16 +18,16 @@
 <br />Cluster plot based on normalised RMSDs for tripartite TPRs
 
 [Unitary TPR Cluster Plot](http://student.cryst.bbk.ac.uk/~md003/1TPRCluster.html)
-<br />Pairwise analysis for unitary TPRs is still in progress. Cluster plot based on normalised RMSDs for unitary TPRs will be prepared when analysis is complete
+<br /><b>[IN PROGRESS]</b> Pairwise analysis for unitary TPRs is still in progress. Cluster plot based on normalised RMSDs for unitary TPRs will be prepared when analysis is complete
 
 [Intra-TPR Helical Angle Distribution AB](http://student.cryst.bbk.ac.uk/~md003/abAngleDistribution.jpeg)
 <br />Histogram showing the distribution of the angle between helix A and B within TPRs
 
 [Inter-TPR Helical Angle Distribution AA'](http://student.cryst.bbk.ac.uk/~md003/angle.html)
-<br />Histogram showing the distribution of the angle between helix A in a TPR and helix A' in the succeeding TPR
+<br /><b>[IN PROGRESS]</b> Histogram showing the distribution of the angle between helix A in a TPR and helix A' in the succeeding TPR
 
 [Inter-TPR Helical Angle Distribution BA'](http://student.cryst.bbk.ac.uk/~md003/angle.html)
-<br />Histogram showing the distribution of the angle between helix B in a TPR and helix A' in the succeeding TPR
+<br /><b>[IN PROGRESS]</b> Histogram showing the distribution of the angle between helix B in a TPR and helix A' in the succeeding TPR
 
 [References & Bibliography](https://github.com/lmorl01/TPR/wiki/References-&-Bibliography)
 <br />Full list of references and bibliography items
