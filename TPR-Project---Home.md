@@ -30,7 +30,7 @@
 <li>Helix A and helix A' in the subsequent TPR</li>
 <li>Helix B and helix A' in the subsequent TPR</li>
 </ul>
-Outliers have been removed as investigating them identified them to represent errors in determining the correct helices. Angles are identified from the Helix Pair output files using getHelicalAngles.pl and a log of the analysis is [here](http://student.cryst.bbk.ac.uk/~md003/angle.html)
+Outliers have been removed as investigating them identified them to represent errors in determining the correct helices. Angles are identified from the Helix Pair output files using getHelicalAngles.pl and a log of the analysis is here: http://student.cryst.bbk.ac.uk/~md003/log.txt
 <br /><br />
 
 [Inter-helical Contact Analysis](http://student.cryst.bbk.ac.uk/~md003/contact.html)
