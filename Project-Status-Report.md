@@ -18,7 +18,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td colspan=3 height=20 class=xl769159 width=575 style='height:15.0pt;
-  width:431pt'>04/07/2017</td>
+  width:431pt'>10/08/2017</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl159159 style='height:15.0pt'></td>
@@ -35,141 +35,93 @@ xmlns="http://www.w3.org/TR/REC-html40">
   of the Core Analysis Set</b></td>
   <td class=xl709159 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl709159 style='border-top:none;border-left:none'>&nbsp;</td>
- </tr>
- <tr height=40 style='height:30.0pt'>
-  <td height=40 class=xl669159 width=447 style='height:30.0pt;border-top:none;
-  width:335pt'>Candidate PDB Files that may contain TPRs identified for
-  consideration</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>328</td>
-  <td class=xl659159 style='border-top:none;border-left:none'>&nbsp;</td>
- </tr>
+  </tr>
  <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Candidate
-  PDB Files reviewed</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>250</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>76%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Candidate
-  PDB Files remaining for review</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>78</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>24%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Candidate
-  PDB Files included in Core Set</td>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>PDB Files in the Core Set</td>
   <td class=xl679159 align=right style='border-top:none;border-left:none'>22</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>9%</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'></td>
  </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Candidate
-  PDB Files excluded from Core Set</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>221</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>88%</td>
+  <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Total unitary TPRs across the Core Set</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>100</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'></td>
  </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Candidate
-  PDB Files marked for further review</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>7</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>3%</td>
+     <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Total tripartite TPRs across the Core Set</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>48</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'></td>
  </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl699159 style='height:15.0pt;border-top:none'><b>FATCAT DB
-  Search TPR 1-3</b></td>
-  <td class=xl719159 style='border-top:none;border-left:none'>&nbsp;</td>
-  <td class=xl699159 style='border-top:none;border-left:none'>&nbsp;</td>
+   <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>PDB Files with 2 TPRs</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>4</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'></td>
  </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>FATCAT DB
-  Search run for TPR 1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>14</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>64%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>FATCAT DB
-  Search in progess for TPR 1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>0</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>0%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Excluded
-  from TPR 1-3 (fewer than 3 TPRs)</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>3</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>14%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Prepared
-  for FATCAT DB Search TPR 1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>0</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>0%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>TPR 1-3
-  FATCAT DB Search Failures to be Investigated</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>0</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>0%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Not yet
-  prepared for DB Search TPR 1-3</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>5</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>23%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Average
-  run time for a FATCAT TPR 1-3 DB Search</td>
-  <td class=xl749159 align=right style='border-top:none;border-left:none'>3.8</td>
-  <td class=xl759159 style='border-top:none;border-left:none'>Hours</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl699159 style='height:15.0pt;border-top:none'><b>FATCAT DB
-  Search non-3 TPRs (2, 4, 8, 11 TPRs)</b></td>
-  <td class=xl719159 style='border-top:none;border-left:none'>&nbsp;</td>
-  <td class=xl699159 style='border-top:none;border-left:none'>&nbsp;</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>FATCAT DB
-  Search run for non-3 TPRs</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>7</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>32%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>FATCAT DB
-  Search in progess for non-3 TPRs</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>0</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>0%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Excluded
-  from non-3 TPRs (precisely 3 TPRs)</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>10</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>45%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Prepared
-  for non-3 TPR FATCAT DB Search</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>0</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>0%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>non-3 TPR
-  FATCAT DB Search Failures to be Investigated</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>0</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>0%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Not yet
-  prepared for non-3 TPR DB Search</td>
-  <td class=xl679159 align=right style='border-top:none;border-left:none'>5</td>
-  <td class=xl689159 align=right style='border-top:none;border-left:none'>23%</td>
- </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Average
-  run time for a non-3 TPR FATCAT DB Search</td>
-  <td class=xl749159 align=right style='border-top:none;border-left:none'>5.3</td>
-  <td class=xl759159 style='border-top:none;border-left:none'>Hours</td>
+    <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>PDB Files with 3 TPRs</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>17</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'></td>
  </tr>
 
+    <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>PDB Files with 4 TPRs</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>2</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'></td>
+ </tr>
+    <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>PDB Files with 8 TPRs</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>1</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'></td>
+ </tr>
+    <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>PDB Files with 11 TPRs</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>1</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'></td>
+ </tr>
+    <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>PDB Files with 14 TPRs</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>1</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'></td>
+ </tr>
+
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl699159 style='height:15.0pt;border-top:none'><b>FATCAT DB
+  Searches Completed</b></td>
+  <td class=xl719159 style='border-top:none;border-left:none'>&nbsp;</td>
+  <td class=xl699159 style='border-top:none;border-left:none'>&nbsp;</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>2-TPR Searches</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>4</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'>100%</td>
+ </tr>
+  <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>3-TPR Searches</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>48</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'>100%</td>
+ </tr>
+
+  <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>4-TPR Searches</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>4</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'>100%</td>
+ </tr>
+  <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>8-TPR Searches</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>1</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'>100%</td>
+ </tr>
+  <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>11-TPR Searches</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>1</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'>100%</td>
+ </tr>
+  <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>14-TPR Searches</td>
+  <td class=xl679159 align=right style='border-top:none;border-left:none'>1</td>
+  <td class=xl689159 align=right style='border-top:none;border-left:none'>100%</td>
+ </tr>
+ 
+ <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl699159 style='height:15.0pt;border-top:none'><b>Miscellaneous</b></td>
   <td class=xl719159 style='border-top:none;border-left:none'>&nbsp;</td>
   <td class=xl699159 style='border-top:none;border-left:none'>&nbsp;</td>
@@ -177,19 +129,19 @@ xmlns="http://www.w3.org/TR/REC-html40">
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl659159 style='height:15.0pt;border-top:none'>Storage
   consumed on blackbird</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>72</td>
+  <td class=xl659159 align=right style='border-top:none;border-left:none'>96</td>
   <td class=xl739159 style='border-top:none;border-left:none'>GB</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl729159 style='height:15.0pt;border-top:none'>Scripts
   uploaded to GitHub</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>26</td>
+  <td class=xl659159 align=right style='border-top:none;border-left:none'>52</td>
   <td class=xl659159 style='border-top:none;border-left:none'>&nbsp;</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 class=xl729159 style='height:15.0pt;border-top:none'>References
   &amp; Bibliography Items</td>
-  <td class=xl659159 align=right style='border-top:none;border-left:none'>46</td>
+  <td class=xl659159 align=right style='border-top:none;border-left:none'>61</td>
   <td class=xl659159 style='border-top:none;border-left:none'>&nbsp;</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
@@ -213,7 +165,3 @@ xmlns="http://www.w3.org/TR/REC-html40">
 </body>
 
 </html>
-
-
-
-
