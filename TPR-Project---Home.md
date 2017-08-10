@@ -1,9 +1,12 @@
 
 [Project Status Report](https://github.com/lmorl01/TPR/wiki/Project-Status-Report)
+<br />Summary stats about the number of TPRs in the Core Set, the number of searches run, storage, scripts and references
+
+[Physical Database Schema](http://student.cryst.bbk.ac.uk/~md003/pdbs.pdf)
+<br />The latest physical database schema, showing entities and relationships
 
 [To-Do List](https://github.com/lmorl01/TPR/wiki/To-Do-List)
 
-[Physical Database Schema](http://student.cryst.bbk.ac.uk/~md003/pdbs.pdf)
 
 [TPR Alignments](http://student.cryst.bbk.ac.uk/~md003/alignment.pdf)
 
