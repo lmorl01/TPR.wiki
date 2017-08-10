@@ -5,6 +5,9 @@
 [Physical Database Schema](http://student.cryst.bbk.ac.uk/~md003/pdbs.pdf)
 <br />The latest physical database schema, showing entities and relationships
 
+[Residue Frequency Graphs](http://student.cryst.bbk.ac.uk/~md003/v7/resFreq.html)
+<br />Index of residue frequency graphs showing the frequency with which each residue in the query structure featured in a significant alignment for tripartite TPR searches limited to one block
+
 [To-Do List](https://github.com/lmorl01/TPR/wiki/To-Do-List)
 
 
@@ -12,6 +15,5 @@
 
 [TPR 1-3 Gallery](http://student.cryst.bbk.ac.uk/~md003/TPR_1-3_Gallery.pdf)
 
-[Residue Frequency Graphs](http://student.cryst.bbk.ac.uk/~md003/ResidueFreqGraphs.pdf)
 
 [References & Bibliography](https://github.com/lmorl01/TPR/wiki/References-&-Bibliography)
