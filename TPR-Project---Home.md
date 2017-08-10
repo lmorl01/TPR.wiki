@@ -5,6 +5,9 @@
 [Physical Database Schema](http://student.cryst.bbk.ac.uk/~md003/pdbs.pdf)
 <br />The latest physical database schema, showing entities and relationships
 
+[Scripts](https://github.com/lmorl01/TPR)
+<br />Database scripts in SQL, processing and analysis scripts in Perl, statistical analysis and presentation scripts in R
+
 [TPR 1-3 Gallery](http://student.cryst.bbk.ac.uk/~md003/TPR_1-3_Gallery.pdf)
 <br />A (partial) gallery of TPRs from the Core Set
 
@@ -28,6 +31,9 @@
 
 [Inter-TPR Helical Angle Distribution BA'](http://student.cryst.bbk.ac.uk/~md003/angle.html)
 <br /><b>[IN PROGRESS]</b> Histogram showing the distribution of the angle between helix B in a TPR and helix A' in the succeeding TPR
+
+[Inter-helical Contact Analysis](http://student.cryst.bbk.ac.uk/~md003/contact.html)
+<br /><b>[IN PROGRESS]</b> Inter-helical residue contact analysis scripts are still in development
 
 [References & Bibliography](https://github.com/lmorl01/TPR/wiki/References-&-Bibliography)
 <br />Full list of references and bibliography items
