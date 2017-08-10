@@ -1,16 +1,9 @@
 <h3>Data Analysis</h3><ul>
-<li>78 PDB Codes still to be reviewed for inclusion in the Core Set</li>
-<li>Pairwise results to be uploaded</li>
-<li>2 x problems to be investigated</li>
-<li>Pipeline Analysis to be completed for the remaining items in the Core Set</li>
-<li>Top 200 criteria to be revised and improved</li>
-<li>Pairwise analysis of individual TPRs to be performed</li>
+<li>Pairwise analysis and clustering for unitary TPRs</li>
+<li>Contact analysis</li>
+<li>Sequence analysis</li>
 
-</ul><h3>Clustering</h3><ul>
-<li>Cluster analysis to be performed based on all pairwise sets using normalised RMSD</li>
-<li>Cluster analysis to be performed based on all pairwise sets using FATCAT score</li>
-<li>Calculation of other similarity metrics (e.g. packing angle, curvature & twist) to be performed</li>
-</ul><h3>Sequence Alignment</h3><ul>
+</ul><h3>Sequence Analysis</h3><ul>
 <li>Sequence alignment code to be reviewed and improved</li>
 <li>Sequence alignment anomalies to be investigated</li>
 <li>Sequence alignment residue frequency data to be calculated</li>
