@@ -8,7 +8,10 @@
 [Residue Frequency Graphs](http://student.cryst.bbk.ac.uk/~md003/v7/resFreq.html)
 <br />Index of residue frequency graphs showing the frequency with which each residue in the query structure featured in a significant alignment for tripartite TPR searches limited to one block
 
-[To-Do List](https://github.com/lmorl01/TPR/wiki/To-Do-List)
+[Tripartite TPR Cluster Plot](http://student.cryst.bbk.ac.uk/~md003/3TPRCluster.jpg)
+<br />Cluster plot based on normalised RMSDs for tripartite TPRs
+
+
 
 
 [TPR Alignments](http://student.cryst.bbk.ac.uk/~md003/alignment.pdf)
@@ -17,3 +20,6 @@
 
 
 [References & Bibliography](https://github.com/lmorl01/TPR/wiki/References-&-Bibliography)
+<br />Full list of references and bibliography items
+
+[To-Do List](https://github.com/lmorl01/TPR/wiki/To-Do-List)
