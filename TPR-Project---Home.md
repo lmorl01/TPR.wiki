@@ -24,13 +24,13 @@
 <br /><b>[IN PROGRESS]</b> Pairwise analysis for unitary TPRs is still in progress. Cluster plot based on normalised RMSDs for unitary TPRs will be prepared when analysis is complete
 
 [Intra-TPR Helical Angle Distribution AB](http://student.cryst.bbk.ac.uk/~md003/abAngleDistribution.jpeg)
-<br />Histogram showing the distribution of the angle between helix A and B within TPRs
+<br />Histogram showing the distribution of the angle between helix A and B within TPRs. Outliers have been removed as investigating them identified them to represent errors in determining the correct helices.
 
 [Inter-TPR Helical Angle Distribution AA'](http://student.cryst.bbk.ac.uk/~md003/aaAngleDistribution.jpg)
-<br />Histogram showing the distribution of the angle between helix A in a TPR and helix A' in the succeeding TPR
+<br />Histogram showing the distribution of the angle between helix A in a TPR and helix A' in the succeeding TPR. Outliers have been removed as investigating them identified them to represent errors in determining the correct helices.
 
 [Inter-TPR Helical Angle Distribution BA'](http://student.cryst.bbk.ac.uk/~md003/baAngleDistribution.jpg)
-<br />Histogram showing the distribution of the angle between helix B in a TPR and helix A' in the succeeding TPR
+<br />Histogram showing the distribution of the angle between helix B in a TPR and helix A' in the succeeding TPR. Outliers have <b>NOT</b> yet been removed.
 
 [Inter-helical Contact Analysis](http://student.cryst.bbk.ac.uk/~md003/contact.html)
 <br /><b>[IN PROGRESS]</b> Inter-helical residue contact analysis scripts are still in development
