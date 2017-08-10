@@ -15,7 +15,7 @@
 <br />Sequence alignment of the Core Set to the TPR motif
 
 [TPR 1-3 Gallery](http://student.cryst.bbk.ac.uk/~md003/TPR_1-3_Gallery.pdf)
-<br />A gallery of TPRs
+<br />A (partial) gallery of TPRs from the Core Set
 
 [References & Bibliography](https://github.com/lmorl01/TPR/wiki/References-&-Bibliography)
 <br />Full list of references and bibliography items
