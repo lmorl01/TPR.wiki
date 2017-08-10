@@ -30,7 +30,7 @@
 <br />Histogram showing the distribution of the angle between helix A in a TPR and helix A' in the succeeding TPR. Outliers have been removed as investigating them identified them to represent errors in determining the correct helices.
 
 [Inter-TPR Helical Angle Distribution BA'](http://student.cryst.bbk.ac.uk/~md003/baAngleDistribution.jpg)
-<br />Histogram showing the distribution of the angle between helix B in a TPR and helix A' in the succeeding TPR. Outliers have <b>NOT</b> yet been removed.
+<br />Histogram showing the distribution of the angle between helix B in a TPR and helix A' in the succeeding TPR. Outliers have been removed as investigating them identified them to represent errors in determining the correct helices.
 
 [Inter-helical Contact Analysis](http://student.cryst.bbk.ac.uk/~md003/contact.html)
 <br /><b>[IN PROGRESS]</b> Inter-helical residue contact analysis scripts are still in development
