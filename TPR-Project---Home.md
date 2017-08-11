@@ -18,7 +18,7 @@
 <br />Index of residue frequency graphs showing the frequency with which each residue in the query structure featured in a significant alignment for tripartite TPR searches limited to one block
 
 [Tripartite TPR Cluster Plots](http://student.cryst.bbk.ac.uk/~md003/cluster.html)
-<br />Cluster plots based on normalised RMSDs for tripartite TPRs - with 2, 3, 4, 5 and 6 clusters
+<br />Cluster plots based on normalised RMSDs for tripartite TPRs - with 2, 3, 4, 5, 6 and 7 clusters
 
 [Unitary TPR Cluster Plot](http://student.cryst.bbk.ac.uk/~md003/1TPRCluster.html)
 <br /><b>[IN PROGRESS]</b> Pairwise analysis for unitary TPRs is still in progress. Cluster plot based on normalised RMSDs for unitary TPRs will be prepared when analysis is complete
