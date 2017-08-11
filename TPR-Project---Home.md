@@ -26,9 +26,15 @@
 [TPR Inter-Helical Angle Analysis](http://student.cryst.bbk.ac.uk/~md003/angle.html)
 <br />Histograms showing the distribution of angles between:
 <ul>
-<li>Helix A and helix B in the same TPR</li>
-<li>Helix A and helix A' in the subsequent TPR</li>
-<li>Helix B and helix A' in the subsequent TPR</li>
+<li>Helix A and helix B in the same TPR (AB)</li>
+<li>Helix A and helix A' in the subsequent TPR (AA')</li>
+<li>Helix B and helix A' in the subsequent TPR (BA')</li>
+</ul>
+<br />Scatter graphs showing relationship between:
+<ul>
+<li>Angle AB and angle AA'</li>
+<li>Angle AB and angle BA'</li>
+<li>Angle AA' and angle BA'</li>
 </ul>
 Outliers have been removed as investigating them identified them to represent errors in determining the correct helices. Angles are identified from the Helix Pair output files using getHelicalAngles.pl and a log of the analysis is here: http://student.cryst.bbk.ac.uk/~md003/log.txt
 <br /><br />
