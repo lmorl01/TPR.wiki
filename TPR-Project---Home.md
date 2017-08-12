@@ -20,7 +20,7 @@
 [Tripartite TPR Cluster Plots](http://student.cryst.bbk.ac.uk/~md003/cluster.html)
 <br />Cluster plots based on normalised RMSDs for tripartite TPRs - with 2, 3, 4, 5, 6 and 7 clusters
 
-[Unitary TPR Cluster Plot](http://student.cryst.bbk.ac.uk/~md003/1TPRCluster.html)
+[Unitary TPR Cluster Plot](http://student.cryst.bbk.ac.uk/~md003/cluster.html)
 <br /><b>[IN PROGRESS]</b> Pairwise analysis for unitary TPRs is still in progress. Cluster plot based on normalised RMSDs for unitary TPRs will be prepared when analysis is complete
 
 [TPR Inter-Helical Angle Analysis](http://student.cryst.bbk.ac.uk/~md003/angle.html)
