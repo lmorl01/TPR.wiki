@@ -39,7 +39,7 @@
 Outliers have been removed as investigating them identified them to represent errors in determining the correct helices. Angles are identified from the Helix Pair output files using getHelicalAngles.pl and a log of the analysis is here: http://student.cryst.bbk.ac.uk/~md003/log.txt
 <br /><br />
 
-Inter-helical Contact Analysis
+[Contact Analysis](http://student.cryst.bbk.ac.uk/~md003/contact.html)
 <br />Inter-helical residue contact data has been extracted and uploaded to the database
 
 [References & Bibliography](https://github.com/lmorl01/TPR/wiki/References-&-Bibliography)
