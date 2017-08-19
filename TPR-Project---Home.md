@@ -42,6 +42,8 @@ Outliers have been removed as investigating them identified them to represent er
 [Contact Analysis](http://student.cryst.bbk.ac.uk/~md003/contact.html)
 <br />Inter-helical residue contact data has been extracted and uploaded to the database
 
+[Multiple Sequence Alignment](http://student.cryst.bbk.ac.uk/~md003/sequence.html)
+
 [References & Bibliography](https://github.com/lmorl01/TPR/wiki/References-&-Bibliography)
 <br />Full list of references and bibliography items
 
